@@ -6,7 +6,7 @@ Time Echo is a single-player puzzle platformer for Windows. A rescuer can record
 
 1. Download the repository and extract the archive, or clone it with Git.
 2. Open [GAME/project.godot](GAME/project.godot) in Godot 4.7.2 Standard. Allow the editor to import the assets.
-3. Press F5. Choose Start to enter Calibration or Level Select to try any of the four main rooms. The settings menu offers English and Traditional Chinese.
+3. Press F5. On a fresh profile, Start Game opens Calibration. After completing or skipping the tutorial, Start Game opens First Echo. Level Select always offers Calibration and all four main rooms. The settings menu offers English and Traditional Chinese.
 
 Use A and D to walk or push a box, Space to jump, and E to interact. Select a recording with 1 or 2. Press Q to start and stop recording. Press F to activate the selected Echo. The first successful activation locks both recordings. H reveals one hint at a time, M pauses for an overview, V switches camera views, and R restarts the room.
 
