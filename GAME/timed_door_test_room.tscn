@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://test_room.tscn" id="1_room"]
+[ext_resource type="Script" path="res://timed_door.gd" id="2_door"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_door"]
+size = Vector2(14, 150)
+
+[node name="TimedDoorTestRoom" instance=ExtResource("1_room")]
+
+[node name="Box" parent="StaticBody2D/ColorRect" index="0"]
+position = Vector2(697, -17)
+
+[node name="Obstacle" parent="." index="4"]
+position = Vector2(730, 460)
+
+[node name="ButtonHint" type="Label" parent="." index="6"]
+offset_left = 291.0
+offset_top = 431.0
+offset_right = 369.0
+text = "Press E"
+horizontal_alignment = 1
+
+[node name="TimedDoor" type="StaticBody2D" parent="." index="7" groups=["timed_door"]]
+process_physics_priority = 100
+position = Vector2(535, 409)
+script = ExtResource("2_door")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TimedDoor"]
+shape = SubResource("RectangleShape2D_door")
+
+[node name="Panel" type="ColorRect" parent="TimedDoor"]
+offset_left = -7.0
+offset_top = -75.0
+offset_right = 7.0
+offset_bottom = 75.0
+mouse_filter = 2
+color = Color(0.71, 0.28, 0.26, 1)
+
+[node name="Countdown" type="Label" parent="TimedDoor"]
+offset_left = -55.0
+offset_top = -106.0
+offset_right = 55.0
+text = "Closed"
+horizontal_alignment = 1
+
+[node name="Timer" type="Timer" parent="TimedDoor"]
+process_physics_priority = 100
+process_callback = 0
+wait_time = 5.0
+one_shot = true
+
+[connection signal="pressed" from="TestButton" to="TimedDoor" method="open"]
+[connection signal="timeout" from="TimedDoor/Timer" to="TimedDoor" method="close"]

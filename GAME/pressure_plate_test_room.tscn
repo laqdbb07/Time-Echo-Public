@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://test_room.tscn" id="1_room"]
+[ext_resource type="PackedScene" path="res://pressure_plate.tscn" id="2_plate"]
+[ext_resource type="Script" path="res://pressure_plate_door.gd" id="3_door"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_door"]
+size = Vector2(14, 150)
+
+[node name="PressurePlateTestRoom" instance=ExtResource("1_room")]
+
+[node name="Obstacle" parent="." index="4"]
+position = Vector2(703, 460)
+
+[node name="Exit" parent="." index="5"]
+position = Vector2(742, 465)
+
+[node name="PlateA" parent="." index="6" instance=ExtResource("2_plate")]
+position = Vector2(516, 484)
+
+[node name="PlateB" parent="." index="7" instance=ExtResource("2_plate")]
+position = Vector2(596, 484)
+
+[node name="Label" parent="PlateB" index="2"]
+text = "B"
+
+[node name="PressurePlateDoor" type="StaticBody2D" parent="." index="8" groups=["pressure_plate_door"] node_paths=PackedStringArray("plate_a", "plate_b")]
+process_physics_priority = 100
+position = Vector2(655, 409)
+script = ExtResource("3_door")
+plate_a = NodePath("../PlateA")
+plate_b = NodePath("../PlateB")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PressurePlateDoor"]
+shape = SubResource("RectangleShape2D_door")
+
+[node name="Panel" type="ColorRect" parent="PressurePlateDoor"]
+offset_left = -7.0
+offset_top = -75.0
+offset_right = 7.0
+offset_bottom = 75.0
+mouse_filter = 2
+color = Color(0.71, 0.28, 0.26, 1)
+
+[node name="Lintel" type="ColorRect" parent="PressurePlateDoor"]
+offset_left = -11.0
+offset_top = -80.0
+offset_right = 11.0
+offset_bottom = -75.0
+mouse_filter = 2
+color = Color(0.41, 0.45, 0.53, 1)
+
+[editable path="PlateB"]

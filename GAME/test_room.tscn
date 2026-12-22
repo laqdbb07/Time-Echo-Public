@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://bug1u6x2h5hs7"]
+
+[ext_resource type="PackedScene" uid="uid://c5k8hufey3gf1" path="res://player.tscn" id="1_aiegb"]
+[ext_resource type="PackedScene" uid="uid://ogt8t0fdgpi4" path="res://box.tscn" id="1_oqbmf"]
+[ext_resource type="PackedScene" uid="uid://dit2cwkxgq5j2" path="res://test_button.tscn" id="3_arrdh"]
+[ext_resource type="Script" uid="uid://b542luwnq6xst" path="res://kill_zone.gd" id="4_ju58f"]
+[ext_resource type="Script" uid="uid://bk4862t2qmj67" path="res://exit.gd" id="5_sqxie"]
+[ext_resource type="Script" path="res://test_room.gd" id="6_room"]
+
+[ext_resource type="Script" path="res://level_flow.gd" id="7_flow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kxuq"]
+size = Vector2(800, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mti6b"]
+size = Vector2(40, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fall"]
+size = Vector2(1600, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mm1bc"]
+size = Vector2(30, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_62yky"]
+size = Vector2(24, 40)
+
+[node name="TestRoom" type="Node2D" unique_id=1248982435]
+process_physics_priority = -1000
+script = ExtResource("6_room")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1051770742]
+position = Vector2(400, 500)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1885453879]
+shape = SubResource("RectangleShape2D_4kxuq")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D" unique_id=1225214267]
+offset_left = -400.0
+offset_top = -16.0
+offset_right = 400.0
+offset_bottom = 16.0
+color = Color(1, 0.68, 0.9733334, 1)
+
+[node name="Box" parent="StaticBody2D/ColorRect" unique_id=1348263441 instance=ExtResource("1_oqbmf")]
+position = Vector2(472, -17)
+
+[node name="Player" parent="." unique_id=471469226 instance=ExtResource("1_aiegb")]
+position = Vector2(406, 459)
+
+[node name="TestButton" parent="." unique_id=284649508 instance=ExtResource("3_arrdh")]
+position = Vector2(330, 468)
+
+[node name="KillZone" type="Area2D" parent="." unique_id=402340622]
+collision_mask = 3
+script = ExtResource("4_ju58f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillZone" unique_id=340389333]
+position = Vector2(779, 473)
+shape = SubResource("RectangleShape2D_mti6b")
+
+[node name="FallBoundary" type="CollisionShape2D" parent="KillZone"]
+position = Vector2(400, 600)
+shape = SubResource("RectangleShape2D_fall")
+
+[node name="Obstacle" type="StaticBody2D" parent="." unique_id=472180698]
+position = Vector2(525, 460)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacle" unique_id=896866839]
+shape = SubResource("RectangleShape2D_mm1bc")
+
+[node name="ColorRect" type="ColorRect" parent="Obstacle" unique_id=1313516869]
+offset_left = -15.0
+offset_top = -25.0
+offset_right = 15.0
+offset_bottom = 25.0
+color = Color(0.5529556, 0.55295557, 0.55295557, 1)
+
+[node name="Exit" type="Area2D" parent="." unique_id=1177942629]
+collision_mask = 3
+position = Vector2(670, 465)
+script = ExtResource("5_sqxie")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit" unique_id=1640966891]
+shape = SubResource("RectangleShape2D_62yky")
+
+[node name="ColorRect" type="ColorRect" parent="Exit" unique_id=76256055]
+offset_left = -12.0
+offset_top = -20.0
+offset_right = 12.0
+offset_bottom = 20.0
+color = Color(0.116666794, 1, 0, 1)
+
+[node name="LevelFlow" type="CanvasLayer" parent="." node_paths=PackedStringArray("player", "exit")]
+script = ExtResource("7_flow")
+player = NodePath("../Player")
+exit = NodePath("../Exit")
+
+[node name="EchoStatus" type="CanvasLayer" parent="."]

@@ -1,0 +1,721 @@
+msgid ""
+msgstr ""
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Temporal Research Lab"
+msgstr "時間實驗室"
+
+msgid "Start Game"
+msgstr "開始"
+
+msgid "Level Select"
+msgstr "選關"
+
+msgid "How to Play"
+msgstr "玩法"
+
+msgid "Quit"
+msgstr "離開"
+
+msgid "Choose a level."
+msgstr "選擇要進入的關卡"
+
+msgid "Main Menu"
+msgstr "返回主選單"
+
+msgid "Reach the exit with your present self."
+msgstr "操控本體抵達出口即可通關"
+
+msgid "A / D    Move and push boxes"
+msgstr "A / D　移動與推箱"
+
+msgid "Space    Jump"
+msgstr "空白鍵　跳躍"
+
+msgid "E    Press a nearby button"
+msgstr "E　操作附近的按鈕"
+
+msgid "1 / 2    Select an Echo slot"
+msgstr "1 / 2　選擇分身槽位"
+
+msgid "Q    Start or stop recording (up to 10 s)"
+msgstr "Q　開始或停止錄製（最多 10 秒）"
+
+msgid "F    Play the selected Echo"
+msgstr "F　啟動所選槽位的 Echo"
+
+msgid "R    Restart the level"
+msgstr "R　整關重來"
+
+msgid "Esc    Pause or resume"
+msgstr "Esc　暫停或恢復"
+
+msgid "Could not load the level (%s)."
+msgstr "無法載入關卡（%s）"
+
+msgid "Could not change scenes (%s)."
+msgstr "無法切換場景（%s）"
+
+msgid "Level Clear"
+msgstr "通關"
+
+msgid "You reached the exit."
+msgstr "本體已抵達出口"
+
+msgid "Next Level"
+msgstr "下一關"
+
+msgid "Restart Level"
+msgstr "重新開始本關"
+
+msgid "You Escaped"
+msgstr "逃脫成功"
+
+msgid "You made it out of the lab."
+msgstr "本體已逃離實驗室"
+
+msgid "First Echo"
+msgstr "初次回響"
+
+msgid "Double Echo"
+msgstr "雙重回響"
+
+msgid "Shoulder Switch"
+msgstr "借我肩膀"
+
+msgid "Final Echo"
+msgstr "最後的實驗"
+
+msgid "Plate Gate"
+msgstr "雙板門"
+
+msgid "Door T1"
+msgstr "限時門 T1"
+
+msgid "Door T2"
+msgstr "限時門 T2"
+
+msgid "EXIT"
+msgstr "出口"
+
+msgid "A / D: Move or push     Space: Jump     E: Switch"
+msgstr "A / D 移動與推箱　空白鍵 跳躍　E 按鈕"
+
+msgid "Level Overview    ·    Paused    ·    M to resume"
+msgstr "關卡總覽　·　已暫停　·　M 繼續"
+
+msgid "A / D: Move or push     Space: Jump     E: Switch     M: Overview"
+msgstr "A / D 移動與推箱　空白鍵 跳躍　E 按鈕　M 關卡總覽"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Music"
+msgstr "配樂"
+
+msgid "Sound Effects"
+msgstr "音效"
+
+msgid "Voice"
+msgstr "廣播"
+
+msgid "Language"
+msgstr "語言"
+
+msgid "Subtitles"
+msgstr "字幕"
+
+msgid "Fullscreen"
+msgstr "全螢幕"
+
+msgid "On"
+msgstr "開啟"
+
+msgid "Off"
+msgstr "關閉"
+
+msgid "Apply"
+msgstr "套用"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Left / Right to adjust     ·     Esc to cancel"
+msgstr "左右鍵調整　·　Esc 取消"
+
+msgid "Could not save settings."
+msgstr "無法儲存設定。"
+
+msgid "↑ ↓   Navigate       Enter   Select"
+msgstr "↑ ↓　移動　　 Enter　確認"
+
+msgid "Calibration"
+msgstr "校準實驗"
+
+msgid "Watch Intro"
+msgstr "重播開場"
+
+msgid "Watch Ending"
+msgstr "重播結尾"
+
+msgid "Space"
+msgstr "空白鍵"
+
+msgid "Move and push boxes"
+msgstr "移動與推箱"
+
+msgid "Jump"
+msgstr "跳躍"
+
+msgid "Press a nearby button"
+msgstr "操作附近的按鈕"
+
+msgid "Select an Echo slot"
+msgstr "選擇分身槽位"
+
+msgid "Start or stop recording (10 s max)"
+msgstr "開始或停止錄製（最多 10 秒）"
+
+msgid "Play the selected Echo"
+msgstr "啟動所選槽位的分身"
+
+msgid "Restart the level"
+msgstr "整關重來"
+
+msgid "Switch view"
+msgstr "切換視角"
+
+msgid "Pause for overview"
+msgstr "暫停總覽"
+
+msgid "Pause or resume"
+msgstr "暫停或恢復"
+
+msgid "Record"
+msgstr "錄製"
+
+msgid "Replay"
+msgstr "回放"
+
+msgid "Escape"
+msgstr "逃脫"
+
+msgid "English"
+msgstr "繁體中文"
+
+msgid "Move away from the start. Press Q on solid ground, perform your actions, then press Q again."
+msgstr "先離開出生點。站穩後按 Q 開始錄製，完成動作後再按一次 Q。"
+
+msgid "Calibration uses one slot. Record all the Echoes you need before F locks recording. Each stays for 3 s after replay."
+msgstr "校準只用一槽。先錄好需要的分身，首次按 F 成功回放就會鎖定錄製。每個分身回放後會停留 3 秒。"
+
+msgid "Your Echoes can hold plates and press buttons. Work together to open doors, then reach the exit yourself."
+msgstr "分身能踩住壓力板，也能按下按鈕。合作開門後，讓本體抵達出口。"
+
+msgid "V    Switch view     M    Pause for overview"
+msgstr "V　切換視角　　M　暫停總覽"
+
+msgid "Paused"
+msgstr "已暫停"
+
+msgid "Esc: Resume"
+msgstr "Esc　繼續遊戲"
+
+msgid "Resume"
+msgstr "繼續遊戲"
+
+msgid "Game Over"
+msgstr "挑戰失敗"
+
+msgid "The door crushed the player."
+msgstr "本體被門夾住了。"
+
+msgid "Closed"
+msgstr "已關閉"
+
+msgid "Door"
+msgstr "門"
+
+msgid "V   Full view"
+msgstr "V   全景"
+
+msgid "V   Close view"
+msgstr "V   近景"
+
+msgid "M   Overview"
+msgstr "M   暫停總覽"
+
+msgid "Box jammed"
+msgstr "箱子卡住"
+
+msgid "%d s"
+msgstr "%d 秒"
+
+msgid "%.1f s"
+msgstr "%.1f 秒"
+
+msgid "Echo %d: %s"
+msgstr "分身 %d：%s"
+
+msgid "Echo %d"
+msgstr "分身 %d"
+
+msgid "a door"
+msgstr "門"
+
+msgid "a box"
+msgstr "箱子"
+
+msgid "the player"
+msgstr "本體"
+
+msgid "the cyan Echo"
+msgstr "青色分身"
+
+msgid "the violet Echo"
+msgstr "紫色分身"
+
+msgid "solid scenery"
+msgstr "場景障礙物"
+
+msgid "Empty"
+msgstr "空白"
+
+msgid "Recording %s"
+msgstr "錄製中 %s"
+
+msgid "Replaying %s"
+msgstr "回放中 %s"
+
+msgid "Holding %s"
+msgstr "停留中 %s"
+
+msgid "Already used"
+msgstr "已使用"
+
+msgid "Ready"
+msgstr "就緒"
+
+msgid "Recording is locked."
+msgstr "錄製已鎖定。"
+
+msgid "The first successful F locks both slots."
+msgstr "第一次按 F 成功啟動分身後，兩槽都會鎖定錄製。"
+
+msgid "1 / 2: Select     F: Activate     R: Restart     Esc: Pause"
+msgstr "1 / 2 選槽　　F 啟動　　R 重來　　Esc 暫停"
+
+msgid "1 / 2: Select     Q: Record / Stop     F: Activate     R: Restart     Esc: Pause"
+msgstr "1 / 2 選槽　　Q 錄製／停止　　F 啟動　　R 重來　　Esc 暫停"
+
+msgid "Recording is locked. Press R to restart."
+msgstr "錄製已鎖定，按 R 重新開始本關。"
+
+msgid "Stand on clear ground to record."
+msgstr "請在沒有障礙的地面站穩再錄製。"
+
+msgid "Echo blocked by %s. Clear the recording origin and press F again."
+msgstr "%s擋住了分身。清空錄製起點後再按 F。"
+
+msgid "Echo blocked after reset by %s. Choose another slot or re-record."
+msgstr "重置後%s會擋住起點，請改選另一槽或重新錄製。"
+
+msgid "The door may be open when your echo gets here."
+msgstr "分身走到這裡時，這扇門可能已經開了。"
+
+msgid "Move with A / D and jump with Space."
+msgstr "按 A／D 移動，空白鍵跳躍。"
+
+msgid "Stand just left of the first box and press Q to record Echo 1."
+msgstr "站在第一個箱子左邊，按 Q 錄製分身 1。"
+
+msgid "Press 2 to select Echo 2."
+msgstr "按 2 選擇分身 2。"
+
+msgid "Just before the first gate, press Q, hold D and tap E at about 0.8 s."
+msgstr "在第一扇門前按 Q，按住 D，約 0.8 秒時按一下 E。"
+
+msgid "Press 1 to select Echo 1."
+msgstr "按 1 選擇分身 1。"
+
+msgid "Press F to start Echo 1."
+msgstr "按 F 啟動分身 1。"
+
+msgid "Press 1, then F to start Echo 1."
+msgstr "先按 1，再按 F 啟動分身 1。"
+
+msgid "Wait on B for a few seconds, then press Q to save Echo 1."
+msgstr "站在 B 板上等幾秒，再按 Q 儲存分身 1。"
+
+msgid "Jump over the first box and stand on B."
+msgstr "跳過第一個箱子，站到 B 板上。"
+
+msgid "Push the first box onto A."
+msgstr "把第一個箱子推到 A 板上。"
+
+msgid "Land, then press Q to save Echo 2."
+msgstr "落地後按 Q 儲存分身 2。"
+
+msgid "Release D after about 1.7 s of walking, then wait about 3.6 s and jump."
+msgstr "走約 1.7 秒後放開 D，再等約 3.6 秒後跳躍。"
+
+msgid "Hold D and tap E at about 0.8 s."
+msgstr "按住 D，約 0.8 秒時按一下 E。"
+
+msgid "Press R to record both Echoes."
+msgstr "按 R 重來，先錄好兩個分身。"
+
+msgid "Press R to try again."
+msgstr "按 R 再試一次。"
+
+msgid "Cross the first door and stand on C."
+msgstr "穿過第一扇門，站上 C 板。"
+
+msgid "Press F to start Echo 2."
+msgstr "按 F 啟動分身 2。"
+
+msgid "Press 2, then F to start Echo 2."
+msgstr "先按 2，再按 F 啟動分身 2。"
+
+msgid "Stay on C while Echo 2 presses E."
+msgstr "分身 2 按 E 時，請站在 C 板上。"
+
+msgid "Push the second box left until it clears the door."
+msgstr "把第二個箱子往左推，直到完全離開門檻。"
+
+msgid "Jump over the second box to reach its right side."
+msgstr "跳過第二個箱子，到它的右邊。"
+
+msgid "Jump left to the exit."
+msgstr "往左跳到出口。"
+
+msgid "Jump onto Echo 2 from the side."
+msgstr "從側面跳上分身 2 的頭頂。"
+
+msgid "Push the box beneath Echo 2's jump."
+msgstr "把箱子推到分身 2 的落點下方。"
+
+msgid "Press E"
+msgstr "按 E"
+
+msgid "%.2f s"
+msgstr "%.2f 秒"
+
+msgid "Recording"
+msgstr "錄製中"
+
+msgid "Replaying"
+msgstr "回放中"
+
+msgid "Holding"
+msgstr "停留中"
+
+msgid "Ready · Blocked"
+msgstr "就緒 · 啟動受阻"
+
+msgid "Empty · Locked"
+msgstr "空白 · 已鎖定"
+
+msgid "Select"
+msgstr "選槽"
+
+msgid "Locked"
+msgstr "已鎖定"
+
+msgid "Record / Stop"
+msgstr "錄製／停止"
+
+msgid "Activate"
+msgstr "啟動"
+
+msgid "Retry"
+msgstr "重試"
+
+msgid "Restart"
+msgstr "重來"
+
+msgid "Close view"
+msgstr "近景"
+
+msgid "Full view"
+msgstr "全景"
+
+msgid "Overview"
+msgstr "暫停總覽"
+
+msgid "Pause"
+msgstr "暫停"
+
+msgid "Input times (s)"
+msgstr "按鍵時刻（秒）"
+
+msgid "Recorded   %s"
+msgstr "錄製長度　%s"
+
+msgid "Door  %s"
+msgstr "門  %s"
+
+msgid "T%d  %s"
+msgstr "T%d  %s"
+
+msgid "E  × %d"
+msgstr "E  × %d"
+
+msgid "Space  × %d"
+msgstr "空白鍵  × %d"
+
+msgid "Played   %.3f s"
+msgstr "已回放　%.3f 秒"
+
+msgid "Held   %.3f s"
+msgstr "已停留　%.3f 秒"
+
+msgid "Left / Right    %d / %d"
+msgstr "左右鍵翻頁　%d / %d"
+
+msgid "A / D to push. Leave a step on the left. Space to jump: cyan, violet, then you."
+msgstr "A／D 推箱，箱子和青色分身左側要留出落腳處。按空白鍵依序起跳，青色、紫色、最後是你。"
+
+msgid "Push with D. Stop one box width before the ledge. Press Space, then move right."
+msgstr "按 D 推箱，離出口平台約一個箱寬時放開。先按空白鍵起跳，再往右移。"
+
+msgid "You ran in place for two seconds. Your Echo ran several meters. How?"
+msgstr "你原地跑了兩秒，分身卻跑了好幾公尺。怎麼回事？"
+
+msgid "Does the wristband record how far you ran or how long you held D? What if the door opens before replay?"
+msgstr "腕帶記住的是你跑了多遠，還是你按住 D 多久？如果回放時門開了呢？"
+
+msgid "Record Echo 2. Hold D against the door and press E when you'd reach the button. Let Echo 1 open the door. Stand on C, then start Echo 2. Yes, run into the door."
+msgstr "錄分身 2 時，頂著門按住 D，估計跑到按鈕那一刻按 E。等分身 1 開門，踩住 C 再啟動分身 2。門關著，想像力不用跟著關。"
+
+msgid "How can you rise twice before you even jump?"
+msgstr "怎麼讓自己還沒起跳，就先升空兩次？"
+
+msgid "When the Echo under you jumps, you go up too. What if another Echo jumps underneath you both?"
+msgstr "腳下的分身起跳，能把你一起帶上去。要是它腳下也有個會跳的分身呢？"
+
+msgid "Stack up on the crate, leaving room on the left. Cyan jumps first. Violet jumps as cyan rises. Jump right as violet rises. No cutting in line."
+msgstr "在箱上疊三層，青色在下、紫色在中、你在上，左邊留出落腳處。青色先跳，趁它上升讓紫色跳，再趁紫色上升往右跳。別插隊。"
+
+msgid "How can the same pair of shoulders be taller the second time?"
+msgstr "同一副肩膀，怎麼借第二次就高了一截？"
+
+msgid "The T2 button is higher than the first. What could lift both Echoes while one carries the other?"
+msgstr "T2 的按鈕比 T1 更高。分身 1 背著分身 2 時，能站上什麼來墊高兩人？"
+
+msgid "Have Echo 2 jump off Echo 1 and press E at the peak for T1. Let Echo 1 carry Echo 2 back onto crate A. Jump and press E again for T2. Thank your driver."
+msgstr "讓分身 2 從分身 1 頭上起跳，最高點按 E 開 T1。再讓分身 1 載它回到 A 箱頂，分身 2 照樣跳起按 E 開 T2。記得謝謝司機。"
+
+msgid "How can starting later help you beat the clock?"
+msgstr "什麼東西，越晚開始，反而越來得及？"
+
+msgid "The control room button gives you three seconds. Where do you want to be when your Echo presses it?"
+msgstr "控制室的按鈕只能換來三秒。分身按下去的那一刻，你想站在哪裡？"
+
+msgid "Record Echo 1 first. Use crate A to reach the skylight. Inside, record Echo 2 pressing E. Start Echo 1. Push B to the last door, then start Echo 2. Why waste three seconds commuting?"
+msgstr "錄好分身 1 後，踩 A 箱上屋頂，從天窗進控制室，用第二槽錄下按 E。先啟動分身 1，推 B 箱到最後一道門前再啟動分身 2。三秒鐘，還想拿來通勤？"
+
+msgid "Another clue? Press H."
+msgstr "還想再找一條線索嗎？按 H。"
+
+msgid "Want the solution? Press H."
+msgstr "想直接看解法嗎？按 H。"
+
+msgid "Press 2 to select Slot 2, then Q to record your second Echo."
+msgstr "按 2 選擇第二槽，再按 Q 錄製第二個分身。"
+
+msgid "Need a hint? Press H."
+msgstr "需要提示嗎？按 H。"
+
+msgid "Skip Tutorial"
+msgstr "跳過教學"
+
+msgid "Move left of the start before recording."
+msgstr "先往左離開出生點，再開始錄製。"
+
+msgid "Reveal the next hint in levels 1-4"
+msgstr "查看第 1 至 4 關的下一層提示"
+
+msgid "Wrist device detected. Calibrating..."
+msgstr "偵測到手腕裝置，正在校準……"
+
+msgid "Stay on B for a moment. Press Q again to save."
+msgstr "留在 B 板上等一會，再按 Q 結束錄製。"
+
+msgid "Both plates are powered. Press E to open the gate."
+msgstr "兩塊板已通電。按 E 開門。"
+
+msgid "Walk to B beside the crate. Stop there and press E."
+msgstr "走到箱子旁的 B 板，站穩後按 E。"
+
+msgid "Jump onto the step with Space and walk to the exit."
+msgstr "按空白鍵跳上平台，再走到出口。"
+
+msgid "Hold D to walk through while your Echo holds B."
+msgstr "趁分身踩住 B 板，按住 D 往右穿過門。"
+
+msgid "The gate is closed. Press R to try again."
+msgstr "門已關閉。按 R 再試一次。"
+
+msgid "Watch your Echo. Walk right when the gate opens."
+msgstr "看看你的分身。門打開時，往右走。"
+
+msgid "Button not activated. Q to retry, F to replay. Press E on B."
+msgstr "按鈕沒有啟動。Q 重錄，F 回放。站上 B 板後按 E。"
+
+msgid "Press F. Your Echo will repeat your actions."
+msgstr "按 F，分身就會重現你剛才的動作。"
+
+msgid "Hold A to walk left to the Q sign."
+msgstr "按住 A 向左走到 Q 標示處。"
+
+msgid "Walk right with D to the Q sign."
+msgstr "按 D 向右走回 Q 標示處。"
+
+msgid "Press Q to start recording, then walk left to B."
+msgstr "按 Q 開始錄製，再向左走到 B 板。"
+
+msgid "Calibration complete"
+msgstr "校準完成"
+
+msgid "You can now record a second Echo."
+msgstr "你可以錄製第二個分身了。"
+
+msgid "Enter to continue"
+msgstr "按 Enter 繼續"
+
+msgid "Emergency lockdown"
+msgstr "實驗室緊急封鎖"
+
+msgid "Esc  Pause    K  Skip"
+msgstr "Esc  暫停    K  跳過"
+
+msgid "Skip Calibration"
+msgstr "跳過校準實驗"
+
+msgid "Unlocked"
+msgstr "已解鎖"
+
+msgid "Chamber reset"
+msgstr "設備復原中"
+
+msgid "Reset loop"
+msgstr "復原指令重複"
+
+msgid "Time anomaly"
+msgstr "時間異常"
+
+msgid "Lockdown"
+msgstr "緊急封鎖"
+
+msgid "Main passage sealed"
+msgstr "主要通道已關閉"
+
+msgid "Personnel remaining"
+msgstr "尚未撤離人數"
+
+msgid "Evacuate"
+msgstr "緊急撤離"
+
+# 救援演練、實驗廣播與告別
+msgid "Esc   Skip"
+msgstr "Esc   跳過"
+
+msgid "Hold Esc   Credits"
+msgstr "按住 Esc   前往名單"
+
+msgid "CONTROL"
+msgstr "控制室"
+
+msgid "RESCUER"
+msgstr "救援員"
+
+msgid "Everyone's out."
+msgstr "所有人都出來了。"
+
+msgid "I'm still holding the door."
+msgstr "我還在撐門。"
+
+msgid "RESCUE DRILL"
+msgstr "救援演練"
+
+msgid "Weeks later"
+msgstr "幾週後"
+
+msgid "RESCUE TECHNOLOGY TRIAL"
+msgstr "救援技術試驗"
+
+msgid "Volunteers wanted"
+msgstr "招募志願者"
+
+msgid "What if the one holding the door could get out too?"
+msgstr "如果撐門的人也能安全撤離呢？"
+
+msgid "Volunteer"
+msgstr "自願參加"
+
+msgid "Enrolled"
+msgstr "已報名"
+
+msgid "ECHO WRISTBAND"
+msgstr "時間回聲腕帶"
+
+msgid "Slot 01 online"
+msgstr "第一槽已啟動"
+
+msgid "TRIAL SIMULATION"
+msgstr "實驗模擬"
+
+msgid "Wristband recording"
+msgstr "腕帶正在錄製動作"
+
+msgid "Return to start"
+msgstr "回到起點"
+
+msgid "Echo replaying your actions"
+msgstr "時間回聲正在重現你的動作"
+
+msgid "HUMAN SUBJECTS    01"
+msgstr "受試人數    01"
+
+msgid "Can one person complete a two-person test?"
+msgstr "一個人能完成兩個人的測試嗎？"
+
+msgid "PEOPLE INSIDE"
+msgstr "室內人數"
+
+msgid "PEOPLE INSIDE   01"
+msgstr "室內人數   01"
+
+msgid "You couldn't have made it alone."
+msgstr "你無法獨自走到這裡。"
+
+msgid "And yet, it was always you."
+msgstr "然而，陪你走到最後的，始終是你自己。"
+
+msgid "A GAME BY"
+msgstr "製作團隊"
+
+msgid "THANK YOU FOR PLAYING"
+msgstr "感謝遊玩"
+
+msgid "Emergency lockdown in effect."
+msgstr "已啟動緊急封鎖。"
+
+msgid "The experiment went wrong."
+msgstr "實驗出了意外。"
+
+msgid "Work with your past selves"
+msgstr "和過去的自己合作，"
+
+msgid "to escape the lab."
+msgstr "逃出實驗室。"
+
+msgid "Warning."
+msgstr "警告。"
+
+msgid "Core instability detected."
+msgstr "偵測到核心不穩定。"

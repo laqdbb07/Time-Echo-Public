@@ -1,0 +1,319 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://mechanisms/lab.gd" id="lab"]
+[ext_resource type="Texture2D" path="res://environment/observation_room.png" id="observation"]
+[ext_resource type="Script" path="res://environment/dust.gd" id="dust"]
+[ext_resource type="Script" path="res://mechanisms/circuit.gd" id="circuit"]
+[ext_resource type="Script" path="res://focus_camera.gd" id="camera"]
+
+[ext_resource type="Script" path="res://first_echo.gd" id="1_room"]
+[ext_resource type="PackedScene" path="res://player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://box.tscn" id="3_box"]
+[ext_resource type="PackedScene" path="res://pressure_plate.tscn" id="4_plate"]
+[ext_resource type="Script" path="res://pressure_plate_door.gd" id="5_plates"]
+[ext_resource type="PackedScene" path="res://test_button.tscn" id="6_button"]
+[ext_resource type="Script" path="res://timed_door.gd" id="7_timed"]
+[ext_resource type="Script" path="res://exit.gd" id="8_exit"]
+[ext_resource type="Script" path="res://level_flow.gd" id="9_flow"]
+
+[sub_resource type="RectangleShape2D" id="Floor"]
+size = Vector2(1152, 40)
+
+[sub_resource type="RectangleShape2D" id="Wall"]
+size = Vector2(24, 192)
+
+[sub_resource type="RectangleShape2D" id="Platform"]
+size = Vector2(80, 20)
+
+[sub_resource type="RectangleShape2D" id="Door"]
+size = Vector2(16, 188)
+
+[sub_resource type="RectangleShape2D" id="Exit"]
+size = Vector2(36, 38)
+
+[node name="FirstEcho" type="Node2D"]
+process_physics_priority = -1000
+script = ExtResource("1_room")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+offset_left = -1024.0
+offset_top = -1024.0
+offset_right = 2176.0
+offset_bottom = 1376.0
+mouse_filter = 2
+color = Color(0.035, 0.064, 0.112, 1)
+z_index = -10
+
+[node name="ObservationRoom" type="Sprite2D" parent="."]
+z_index = -6
+texture_filter = 1
+texture = ExtResource("observation")
+centered = false
+offset = Vector2(-128, 0)
+
+[node name="Dust" type="Node2D" parent="ObservationRoom"]
+script = ExtResource("dust")
+lamps = PackedVector2Array(115, 310, 295, 310, 519, 310, 760, 310, 969, 310)
+
+[node name="TimedRoom" type="ColorRect" parent="."]
+offset_left = 850.0
+offset_top = 290.0
+offset_right = 1056.0
+offset_bottom = 484.0
+mouse_filter = 2
+color = Color(0.085, 0.135, 0.19, 1)
+z_index = -2
+
+[node name="Floor" type="StaticBody2D" parent="."]
+position = Vector2(576, 504)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor"]
+shape = SubResource("Floor")
+
+[node name="Surface" type="ColorRect" parent="Floor"]
+offset_left = -576.0
+offset_top = -20.0
+offset_right = 576.0
+offset_bottom = 20.0
+mouse_filter = 2
+color = Color(0.19, 0.31, 0.39, 1)
+
+[node name="LeftWall" type="StaticBody2D" parent="."]
+position = Vector2(32, 388)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall"]
+shape = SubResource("Wall")
+
+[node name="Surface" type="ColorRect" parent="LeftWall"]
+offset_left = -12.0
+offset_top = -96.0
+offset_right = 12.0
+offset_bottom = 96.0
+mouse_filter = 2
+color = Color(0.19, 0.31, 0.39, 1)
+
+[node name="RightWall" type="StaticBody2D" parent="."]
+position = Vector2(1068, 388)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall"]
+shape = SubResource("Wall")
+
+[node name="Surface" type="ColorRect" parent="RightWall"]
+offset_left = -12.0
+offset_top = -96.0
+offset_right = 12.0
+offset_bottom = 96.0
+mouse_filter = 2
+color = Color(0.19, 0.31, 0.39, 1)
+
+[node name="Platform" type="StaticBody2D" parent="."]
+position = Vector2(640, 361)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform"]
+shape = SubResource("Platform")
+one_way_collision = true
+
+[node name="Surface" type="ColorRect" parent="Platform"]
+offset_left = -40.0
+offset_top = -10.0
+offset_right = 40.0
+offset_bottom = 10.0
+mouse_filter = 2
+color = Color(0.19, 0.31, 0.39, 1)
+
+[node name="PlatformEdge" type="ColorRect" parent="Platform"]
+offset_left = -40.0
+offset_top = -10.0
+offset_right = 40.0
+offset_bottom = -7.0
+mouse_filter = 2
+color = Color(0.24, 0.85, 0.77, 1)
+
+[node name="PlateBox" parent="." instance=ExtResource("3_box")]
+position = Vector2(180, 467)
+
+[node name="ColorRect" parent="PlateBox" index="0"]
+color = Color(0.67, 0.34, 0.23, 1)
+
+[node name="ExitBox" parent="." instance=ExtResource("3_box")]
+position = Vector2(938, 467)
+
+[node name="ColorRect" parent="ExitBox" index="0"]
+color = Color(0.67, 0.34, 0.23, 1)
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(82, 467)
+
+[node name="TestButton" parent="." instance=ExtResource("6_button")]
+position = Vector2(550, 468)
+
+[node name="PlateA" parent="." instance=ExtResource("4_plate")]
+position = Vector2(250, 484)
+
+[node name="Label" parent="PlateA" index="2"]
+theme_override_colors/font_color = Color(0.89, 0.95, 1, 1)
+
+[node name="PlateB" parent="." instance=ExtResource("4_plate")]
+position = Vector2(350, 484)
+
+[node name="Label" parent="PlateB" index="2"]
+theme_override_colors/font_color = Color(0.89, 0.95, 1, 1)
+text = "B"
+
+[node name="PlateC" parent="." instance=ExtResource("4_plate")]
+position = Vector2(801, 484)
+
+[node name="Label" parent="PlateC" index="2"]
+theme_override_colors/font_color = Color(0.89, 0.95, 1, 1)
+text = "C"
+
+[node name="PressurePlateDoor" type="StaticBody2D" parent="." groups=["pressure_plate_door"] node_paths=PackedStringArray("plate_a", "plate_b")]
+process_physics_priority = 100
+position = Vector2(420, 390)
+script = ExtResource("5_plates")
+plate_a = NodePath("../PlateA")
+plate_b = NodePath("../PlateB")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PressurePlateDoor"]
+shape = SubResource("Door")
+
+[node name="Panel" type="ColorRect" parent="PressurePlateDoor"]
+offset_left = -8.0
+offset_top = -94.0
+offset_right = 8.0
+offset_bottom = 94.0
+mouse_filter = 2
+color = Color(0.24, 0.85, 0.77, 1)
+
+[node name="Lintel" type="ColorRect" parent="PressurePlateDoor"]
+offset_left = -13.0
+offset_top = -100.0
+offset_right = 13.0
+offset_bottom = -94.0
+mouse_filter = 2
+color = Color(0.19, 0.31, 0.39, 1)
+
+[node name="TimedDoor" type="StaticBody2D" parent="." groups=["timed_door"]]
+process_physics_priority = 100
+position = Vector2(850, 390)
+script = ExtResource("7_timed")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TimedDoor"]
+shape = SubResource("Door")
+
+[node name="Panel" type="ColorRect" parent="TimedDoor"]
+offset_left = -8.0
+offset_top = -94.0
+offset_right = 8.0
+offset_bottom = 94.0
+mouse_filter = 2
+color = Color(1, 0.74, 0.35, 1)
+
+[node name="Lintel" type="ColorRect" parent="TimedDoor"]
+offset_left = -13.0
+offset_top = -100.0
+offset_right = 13.0
+offset_bottom = -94.0
+mouse_filter = 2
+color = Color(0.19, 0.31, 0.39, 1)
+
+[node name="Countdown" type="Label" parent="TimedDoor"]
+offset_left = -64.0
+offset_top = -134.0
+offset_right = 64.0
+horizontal_alignment = 1
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.74, 0.35, 1)
+theme_override_font_sizes/font_size = 20
+text = "Closed"
+
+[node name="Timer" type="Timer" parent="TimedDoor"]
+process_physics_priority = 100
+process_callback = 0
+wait_time = 5.0
+one_shot = true
+
+[node name="Exit" type="Area2D" parent="."]
+position = Vector2(640, 307)
+collision_mask = 2
+script = ExtResource("8_exit")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit"]
+shape = SubResource("Exit")
+
+[node name="Marker" type="ColorRect" parent="Exit"]
+offset_left = -17.0
+offset_top = -19.0
+offset_right = 17.0
+offset_bottom = 44.0
+mouse_filter = 2
+color = Color(0.12, 0.48, 0.39, 1)
+
+[node name="Light" type="ColorRect" parent="Exit"]
+offset_left = -17.0
+offset_top = -19.0
+offset_right = 17.0
+offset_bottom = -16.0
+mouse_filter = 2
+color = Color(0.24, 0.85, 0.77, 1)
+
+[node name="Label" type="Label" parent="Exit"]
+theme_override_constants/outline_size = 4
+offset_left = -40.0
+offset_top = -48.0
+offset_right = 40.0
+horizontal_alignment = 1
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.24, 0.85, 0.77, 1)
+theme_override_font_sizes/font_size = 18
+text = "EXIT"
+
+[node name="Lab" type="Node2D" parent="."]
+script = ExtResource("lab")
+use_gallery = false
+
+[node name="Circuit" type="Node2D" parent="PressurePlateDoor"]
+script = ExtResource("circuit")
+
+[node name="Circuit" type="Node2D" parent="TimedDoor" node_paths=PackedStringArray("button", "starter")]
+script = ExtResource("circuit")
+button = NodePath("../../TestButton")
+starter = NodePath("../../PlateC")
+code = "E"
+
+[node name="LevelCamera" type="Camera2D" parent="."]
+script = ExtResource("camera")
+room = Rect2(0, 0, 1152, 484)
+
+[node name="LevelFlow" type="CanvasLayer" parent="." node_paths=PackedStringArray("player", "exit")]
+script = ExtResource("9_flow")
+player = NodePath("../Player")
+exit = NodePath("../Exit")
+
+[node name="EchoStatus" type="CanvasLayer" parent="."]
+
+[node name="Hint" type="Label" parent="EchoStatus"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 200.0
+offset_top = -114.0
+offset_right = -200.0
+offset_bottom = -85.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.82, 0.91, 0.96, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[connection signal="pressed" from="TestButton" to="TimedDoor" method="open"]
+[connection signal="timeout" from="TimedDoor/Timer" to="TimedDoor" method="close"]
+
+[editable path="PlateBox"]
+[editable path="ExitBox"]
+[editable path="PlateA"]
+[editable path="PlateB"]
+[editable path="PlateC"]

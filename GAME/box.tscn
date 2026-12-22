@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ogt8t0fdgpi4"]
+
+[ext_resource type="Script" uid="uid://b3mdlp2gjr8fq" path="res://box.gd" id="1_g2tbl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kxuq"]
+size = Vector2(32, 32)
+
+[node name="Box" type="CharacterBody2D" unique_id=1348263441 groups=["box", "resettable"]]
+collision_mask = 3
+script = ExtResource("1_g2tbl")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1196032640]
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+color = Color(0.4252814, 0.039144624, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518530886]
+shape = SubResource("RectangleShape2D_4kxuq")

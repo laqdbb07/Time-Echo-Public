@@ -1,0 +1,9 @@
+[gd_resource type="FontVariation" load_steps=4 format=3]
+
+[ext_resource type="FontFile" path="res://fonts/spleen-8x16.otf" id="1_latin"]
+[ext_resource type="FontFile" path="res://fonts/QiuYeYuanTi-16.ttf" id="2_tc"]
+[ext_resource type="FontFile" path="res://fonts/Cubic.ttf" id="3_cubic"]
+
+[resource]
+base_font = ExtResource("1_latin")
+fallbacks = Array[Font]([ExtResource("2_tc"), ExtResource("3_cubic")])

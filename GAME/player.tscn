@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://c5k8hufey3gf1"]
+
+[ext_resource type="Script" uid="uid://djewyltof65tc" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="Texture2D" path="res://characters/Player.png" id="2_player"]
+[ext_resource type="Script" path="res://characters/rescuer.gd" id="3_rescuer"]
+[ext_resource type="Shader" path="res://characters/stride.gdshader" id="4_stride"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_stride"]
+shader = ExtResource("4_stride")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kxuq"]
+size = Vector2(24, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_side"]
+size = Vector2(1, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mti6b"]
+size = Vector2(40, 48)
+
+[node name="Player" type="CharacterBody2D" unique_id=471469226 groups=["character", "resettable"]]
+collision_layer = 2
+collision_mask = 3
+platform_floor_layers = 1
+script = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=863896070]
+shape = SubResource("RectangleShape2D_4kxuq")
+one_way_collision = true
+
+[node name="LeftSide" type="CollisionShape2D" parent="."]
+position = Vector2(-11.5, 0)
+shape = SubResource("RectangleShape2D_side")
+one_way_collision = true
+one_way_collision_direction = Vector2(1, 0)
+
+[node name="RightSide" type="CollisionShape2D" parent="."]
+position = Vector2(11.5, 0)
+shape = SubResource("RectangleShape2D_side")
+one_way_collision = true
+one_way_collision_direction = Vector2(-1, 0)
+
+[node name="InteractArea" type="Area2D" parent="." unique_id=153195006]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea" unique_id=955895559]
+shape = SubResource("RectangleShape2D_mti6b")
+
+[node name="Rescuer" type="Sprite2D" parent="."]
+process_physics_priority = 50
+z_index = 1
+texture_filter = 1
+material = SubResource("ShaderMaterial_stride")
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_player")
+hframes = 12
+vframes = 13
+script = ExtResource("3_rescuer")

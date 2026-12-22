@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dit2cwkxgq5j2"]
+
+[ext_resource type="Script" uid="uid://dkk4qc6vwbbfa" path="res://test_button.gd" id="1_t2pil"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kxuq"]
+
+[node name="TestButton" type="Area2D" unique_id=284649508 groups=["interactable"]]
+script = ExtResource("1_t2pil")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1952162145]
+shape = SubResource("RectangleShape2D_4kxuq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=566699327]
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+color = Color(1, 0, 0, 1)

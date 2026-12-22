@@ -1,0 +1,83 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://test_room.gd" id="1_room"]
+[ext_resource type="PackedScene" path="res://player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://box.tscn" id="3_box"]
+[ext_resource type="PackedScene" path="res://test_button.tscn" id="4_button"]
+[ext_resource type="Script" path="res://timed_door.gd" id="5_door"]
+
+[sub_resource type="RectangleShape2D" id="Floor"]
+size = Vector2(900, 40)
+
+[sub_resource type="RectangleShape2D" id="Door"]
+size = Vector2(14, 150)
+
+[node name="ShoulderSwitchPrototype" type="Node2D"]
+process_physics_priority = -1000
+script = ExtResource("1_room")
+
+[node name="Floor" type="StaticBody2D" parent="."]
+position = Vector2(450, 620)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor"]
+shape = SubResource("Floor")
+
+[node name="Surface" type="ColorRect" parent="Floor"]
+offset_left = -450.0
+offset_top = -20.0
+offset_right = 450.0
+offset_bottom = 20.0
+mouse_filter = 2
+color = Color(0.19, 0.31, 0.39, 1)
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(120, 584)
+
+[node name="BoxA" parent="." instance=ExtResource("3_box")]
+position = Vector2(300, 584)
+
+[node name="TestButton" parent="." instance=ExtResource("4_button")]
+position = Vector2(300, 415)
+
+[node name="TimedDoor" type="StaticBody2D" parent="." groups=["timed_door"]]
+process_physics_priority = 100
+position = Vector2(650, 525)
+script = ExtResource("5_door")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TimedDoor"]
+shape = SubResource("Door")
+
+[node name="Panel" type="ColorRect" parent="TimedDoor"]
+offset_left = -7.0
+offset_top = -75.0
+offset_right = 7.0
+offset_bottom = 75.0
+mouse_filter = 2
+color = Color(0.71, 0.28, 0.26, 1)
+
+[node name="Countdown" type="Label" parent="TimedDoor"]
+offset_left = -35.0
+offset_top = -103.0
+text = "Closed"
+
+[node name="Timer" type="Timer" parent="TimedDoor"]
+process_physics_priority = 100
+process_callback = 0
+wait_time = 3.0
+one_shot = true
+
+[node name="EchoStatus" type="CanvasLayer" parent="."]
+
+[node name="Instructions" type="Label" parent="."]
+offset_left = 24.0
+offset_top = 127.0
+mouse_filter = 2
+text = "Shoulder Switch prototype — carry Echo 2 onto Box A and jump to press E.\nA / D: Move     Space: Jump     E: Interact     1 / 2: Slot     Q: Record / Stop     F: Replay     R: Restart"
+
+[node name="ButtonHeight" type="Label" parent="."]
+offset_left = 325.0
+offset_top = 403.0
+text = "High switch (185 px)"
+
+[connection signal="pressed" from="TestButton" to="TimedDoor" method="open"]
+[connection signal="timeout" from="TimedDoor/Timer" to="TimedDoor" method="close"]
