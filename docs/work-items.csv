@@ -1,0 +1,58 @@
+type,original_number,opened_by,lead_for_counted_task,related_numbers,title
+issue,1,P1,,,開發規格｜Time Echo 核心玩法、前兩關通關驗收與四關 Windows Demo
+issue,2,P1,P2,19,T01｜從出生點走到測試房出口
+issue,3,P1,P1,20,T02｜錄下一段操作，讓單一 Echo 重做
+issue,4,P1,P1,21,T03｜推箱壓 A 板，踩 B 板開門
+issue,5,P1,P4,23,T04｜從主選單進關、通關與重試
+issue,6,P1,P1,28 29,T05｜站在角色頭上並隨下層移動
+issue,7,P1,P1,22,T06｜在範圍內按 E，進出限時房
+issue,8,P1,P4,24 26 25,T07｜兩槽各自啟動，正確還原場景
+issue,9,P1,P1,27,T08｜First Echo 從錄製一路玩到出口
+issue,10,P1,P1,30,T09｜兩扇門共用卡箱、夾死與重開規則
+issue,11,P1,P1,36,T10｜Echo 生成受阻時可以清障重試
+issue,12,P1,P1,37,T11｜兩個 Echo 反向推同一箱
+issue,13,P1,P1,31,T12｜Double Echo 三段接力跳通關
+issue,14,P1,P1,32,T13｜看懂槽位狀態，暫停後接續原時序
+issue,15,P1,P1,33,T14｜從 Windows 主選單驗收前兩關
+issue,16,P1,P1,34 35,T15｜第三關可直接選擇並通關
+issue,17,P1,P1,38,T16｜第四關可直接選擇，通關後逃離實驗室
+issue,18,P1,,39,T17｜交付四關 Windows 成品，完成異機測試與彩排
+merged PR,19,P2,,2,完成 #2 共用測試房移動、跳躍與重來
+merged PR,20,P1,,3,#3 單一 Echo 錄製與回放
+merged PR,21,P1,,4,#4 推箱壓 A 板，踩 B 板開門
+merged PR,22,P1,,7,#7 在範圍內按 E，進出限時房
+merged PR,23,P4,,5,完成 #5 主選單、選關、通關與重試流程
+merged PR,24,P4,,8,#8 T07｜雙槽 Echo 獨立啟動與場景重置
+merged PR,25,P1,,8,"Revert ""#8 T07｜雙槽 Echo 獨立啟動與場景重置"""
+merged PR,26,P1,,8,#8 恢復雙槽 Echo 與場景重置
+merged PR,27,P1,,9,#9 T08｜First Echo 從錄製一路玩到出口
+merged PR,28,P1,,6,#6 T05｜站在角色頭上並隨下層移動
+merged PR,29,P1,,6,修正 #6 本體與 Echo 的左右碰撞
+merged PR,30,P1,,10,#10 T09｜驗證兩扇門共用卡箱、夾死與重開規則
+merged PR,31,P1,,13,#13 T12｜Double Echo 三段接力跳通關
+merged PR,32,P1,,14,#14 T13｜槽位 HUD 與可續接的暫停選單
+merged PR,33,P1,,15,#15 T14｜從 Windows 主選單驗收前兩關
+merged PR,34,P1,,16,驗證借我肩膀的載人跳與超高按鈕
+merged PR,35,P1,,16,#16 完成第三關「借我肩膀」並接上選關與轉場
+merged PR,36,P1,,11,完成 #11 Echo 生成受阻提示與清障重試
+merged PR,37,P1,,12,T11｜修正兩個 Echo 反向推同一箱
+merged PR,38,P1,,17,完成第四關「最後的實驗」與逃脫結局 (#17)
+merged PR,39,P1,,18,新增細節
+issue,40,P1,P1,,T17.01｜建立可還原的 Windows 原型與英繁雙語介面
+issue,41,P1,P1,51,T17.02｜讓白盔救援員在四關跑、跳、推箱與疊站
+issue,42,P1,P1,52,T17.03｜呈現錄製回溯與兩個 Echo 的完整生命週期
+issue,43,P1,P1,,T17.04｜製作底部雙槽時間軸與暫停操作明細
+issue,44,P1,P1,,T17.05｜用機關造型與通電線路指明對應的門
+issue,45,P1,P1,,T17.06｜把第一關的實驗室視覺延伸到四關與時間核心
+issue,46,P1,P1,,T17.07｜接入機關聲、Afterimage 與第四關動態配樂
+issue,47,P1,P1,,T17.08｜整合主選單、設定、暫停、失敗與通關頁
+issue,48,P1,P1,,T17.09｜加入可跳過的 Calibration 與 H 分層提示
+issue,49,P1,P1,,T17.10｜完成救援回憶、實驗廣播、告別與名單
+issue,50,P1,,57,T17.11｜交付 Windows 成品、初見紀錄與 8 分鐘英文彩排
+merged PR,51,P1,,41,Issue 41
+merged PR,52,P1,,42,T17.03｜整合錄製回溯及雙 Echo 生命週期（#42）
+issue,53,P1,,56,配樂討論｜四關原曲、主選單、暫停、關卡銜接與結局的音樂方向
+issue,54,P1,,,初見試玩｜依四關卡關紀錄調整 H 提醒間隔（首次及後續暫定 120 秒）
+issue,55,P1,,,文案討論｜重新設計四關 H 提示的語氣與三層線索
+merged PR,56,P1,,53,#53 雙主題配樂、四關循環與片頭片尾銜接
+merged PR,57,P1,,50,交付 #50 Windows 驗收紀錄與純簡報展示交接

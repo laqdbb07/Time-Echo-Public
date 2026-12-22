@@ -1,0 +1,141 @@
+original_commit,author_code,author_date,kind,subject
+bb7b885,P1,2026-11-19,non-merge,Add Time Echo agent configuration
+b577ce6,P1,2026-11-19,non-merge,Add issue-tracker.md for Time Echo
+e4f524a,P1,2026-11-19,non-merge,Add triage-labels.md for Time Echo
+874d383,P1,2026-11-19,non-merge,Add domain.md for Time Echo
+78e5e48,P1,2026-11-20,non-merge,Document three-character stacking and carrying in GDD and proposal v1.6
+5c1a84d,P1,2026-11-20,non-merge,Update GDD and proposal v1.7 with the timed room and relay jump
+f9d3b76,P1,2026-12-03,non-merge,Document Time Echo terminology and Level 1 door collisions
+b934873,P1,2026-12-03,non-merge,Record timed-door countdown behavior and GitHub sync convention
+2584706,P1,2026-12-03,non-merge,Allow Level 1 timed door to reopen after fully closing
+aeb634a,P1,2026-12-03,non-merge,Add submitted APA 6 proposal PDF v3
+c11e773,P1,2026-12-03,non-merge,"Sync project documents, proposal video exports and production sources"
+3756e9e,P1,2026-12-03,non-merge,Update game design and archive proposal materials
+2209b13,P2,2026-12-03,non-merge,Add Godot project with player system
+f2f106f,P2,2026-12-03,non-merge,完成 #2 共用測試房移動、跳躍與重來
+5c61d48,P2,2026-12-03,non-merge,修正同一幀死亡與按 R 時重複重載場景
+60e6696,P1,2026-12-03,merge,完成 #2 共用測試房與整關重來（PR #19）
+5ac6232,P1,2026-12-03,non-merge,Implement single Echo recording and playback
+ed76641,P1,2026-12-03,non-merge,Align Echo capture with the player physics step
+ea11a93,P1,2026-12-03,non-merge,Restore boxes to their positions before recording
+2757272,P1,2026-12-03,merge,完成 #3 單一 Echo 錄製、回放與箱位還原
+55fad87,P1,2026-12-04,non-merge,Add the dual pressure plate door test room
+55b9dc7,P1,2026-12-04,non-merge,Reuse the scene color for released pressure plates
+da146b1,P1,2026-12-04,non-merge,Allow boxes and characters on both pressure plates
+b790cef,P1,2026-12-04,merge,完成 #4 雙壓力板與門的連動
+5fc6239,P1,2026-12-04,non-merge,Add the five-second timed door test room
+73e69e7,P1,2026-12-04,merge,完成 #7 限時門與五秒倒數
+21411df,P4,2026-12-06,non-merge,完成 #5 主選單、選關、通關與重試流程
+368805a,P4,2026-12-06,non-merge,完成 #8 雙槽 Echo 錄製、獨立啟動與場景重置
+8579f3a,P1,2026-12-07,merge,完成 #5 主選單、選關與通關流程
+f01d85e,P1,2026-12-07,non-merge,"Revert ""#8 T07｜雙槽 Echo 獨立啟動與場景重置"""
+e1b7ea5,P1,2026-12-07,merge,Merge pull request #25 from revert-24-issue-8
+0a1c323,P1,2026-12-07,merge,完成 #5 主選單、選關與通關流程
+35ce8a2,P1,2026-12-07,non-merge,恢復雙槽 Echo 並整合關卡重置流程
+3d748d5,P1,2026-12-07,non-merge,修正通關畫面重來與門的重置
+4728448,P1,2026-12-07,merge,恢復雙槽 Echo 並整合關卡重置流程
+1988640,P1,2026-12-10,non-merge,完成 #9 First Echo 教學灰盒與 Windows 匯出
+b31a167,P1,2026-12-10,non-merge,統一 #9 門檻判定並穩定場景切換測試
+0a17b84,P1,2026-12-10,non-merge,更新 #9 第一關雙 Echo 合作解法與驗收規格
+fce3aca,P1,2026-12-10,non-merge,更新 #9 第一關雙 Echo 合作解法與驗收規格
+44e1752,P1,2026-12-10,non-merge,完成 #6 三層角色互踩與空中接力跳
+4eff0a6,P1,2026-12-10,non-merge,補齊 #6 中層脫離支撐後的載人驗證
+22869bf,P1,2026-12-10,non-merge,修正 #6 落在上升角色頭頂時的碰撞重疊
+c9c5da3,P1,2026-12-10,non-merge,修正 #6 相近起跳時序的角色碰撞盒重疊
+3a9f2ca,P1,2026-12-10,merge,修正 #6 相近起跳時序的角色碰撞盒重疊
+92ab44d,P1,2026-12-10,non-merge,修正 #6 本體與 Echo 可從側面穿身
+8684c52,P1,2026-12-10,merge,修正 #6 本體與 Echo 可從側面穿身
+c2a7e6c,P1,2026-12-10,merge,完成 #9 First Echo 的雙 Echo 合作解法
+5ea05a5,P1,2026-12-10,non-merge,修正 #9 本體可代替 Echo 1 推第一箱
+60fc91e,P1,2026-12-10,non-merge,精簡 #9 First Echo 的關卡文字與教學提示
+53536a6,P1,2026-12-10,non-merge,收起 #9 First Echo 最後一跳的教學提示
+a7ffa72,P1,2026-12-10,merge,60fc91e 精簡 #9 First Echo 的關卡文字與教學提示 53536a6 收起 #9 First Echo 最後一跳的教學提示
+38ac236,P1,2026-12-10,non-merge,補齊 #10 共用門規則驗收與 Echo 已用提示
+013a498,P1,2026-12-10,non-merge,補強 #10 關門即時性、救援碰撞與驗收畫面
+b2e4012,P1,2026-12-10,merge,完成 #10 兩扇門共用卡箱、夾死與重開驗收
+2369cbc,P1,2026-12-10,non-merge,完成 #13 Double Echo 三段接力跳關卡
+347023a,P1,2026-12-10,non-merge,修正 #13 跳過定位箱的地面接力捷徑
+ac96a21,P1,2026-12-10,merge,完成 #13 Double Echo 三段接力跳關卡
+6348c5b,P1,2026-12-11,non-merge,完成 #14 槽位 HUD 與可續接的暫停選單
+b72f373,P1,2026-12-11,non-merge,修正 #14 HUD 提示衝突與時序資料來源
+eed2ecb,P1,2026-12-11,merge,完成 #14 槽位 HUD 與可續接的暫停選單 (#32)
+14d24b4,P1,2026-12-11,non-merge,補齊 Windows 前兩關的驗收與回歸測試
+297e20f,P1,2026-12-11,non-merge,收緊前兩關驗收的重置與通關判斷
+4d1e607,P1,2026-12-11,merge,補齊 Windows 前兩關的驗收與回歸測試 (#15)
+b7f7cff,P1,2026-12-11,non-merge,驗證借我肩膀的載人跳與超高按鈕
+fa24baf,P1,2026-12-11,merge,Merge pull request #34 from codex/shoulder-switch-graybox
+0ee699b,P1,2026-12-11,non-merge,完成第三關「借我肩膀」並接上選關與轉場
+fa817a8,P1,2026-12-11,non-merge,依起跳支撐判定超高按鈕並補齊轉場回歸
+5bb0ae9,P1,2026-12-11,non-merge,將第三關跟隨鏡頭拉遠至 0.75 倍
+960015a,P1,2026-12-11,non-merge,加入第三關的 M 鍵暫停總覽
+2c17836,P1,2026-12-11,non-merge,第三關遊玩時顯示全圖並保留原字級
+9e36500,P1,2026-12-11,merge,完成第三關「借我肩膀」並接上選關與轉場
+656c46c,P1,2026-12-11,non-merge,修正 Echo 生成位置受阻時的判定與重試提示
+8d6d7bb,P1,2026-12-11,non-merge,收斂門板碰撞計算與 Echo 重試驗收
+62b5d43,P1,2026-12-11,merge,完成 #11 Echo 生成受阻提示與清障重試 (#36)
+e111a99,P1,2026-12-11,non-merge,修正兩個 Echo 反向推同一箱時的位移
+611563e,P1,2026-12-11,merge,完成 T11｜兩個 Echo 反向推同一箱 (#37)
+5378514,P1,2026-12-11,non-merge,完成第四關「最後的實驗」與逃脫結局 (#17)
+28bf420,P1,2026-12-11,non-merge,修正第四關場景座標格式並補強出口驗收 (#17)
+35a0cc7,P1,2026-12-11,merge,整合第四關「最後的實驗」與逃脫結局 (#38)
+cc0b11c,P1,2026-12-11,playthrough branch,加入四關通關示範影片
+3907907,P1,2026-12-13,non-merge,定案白盔受試者與雙 Echo 的角色外觀
+959d6a5,P1,2026-12-13,non-merge,確認底部雙槽時間軸與暫停時的按鍵秒數
+281e208,P1,2026-12-13,non-merge,記錄可跳過的 Level 0 與漸進式提示設計
+3e3bb58,P1,2026-12-13,non-merge,定案 Level 0 校準流程與第二槽解鎖提示
+165e8ef,P1,2026-12-13,non-merge,確認校準實驗的 Echo 按鈕操作、基礎跳躍與解鎖演出
+d29cff8,P1,2026-12-13,non-merge,確認校準房通電規則、H 鍵提示與正式關卡的機關連線
+cdeb871,P1,2026-12-13,non-merge,確認機關連線的美術方向與限時門最後一秒警告
+aaf2125,P1,2026-12-13,non-merge,確認機關音效分工與配樂從校準室到第四關的情緒變化
+b590a58,P1,2026-12-13,non-merge,定案 Afterimage 主旋律、循環配樂與第四關動態配樂方向
+33f2423,P1,2026-12-13,non-merge,採用第三關新版混音，依場上 Echo 數量增減第四關伴奏
+3605e46,P1,2026-12-13,non-merge,確認主角與 Echo 動畫方向，補充錄製特效與回溯比較
+3188f2c,P1,2026-12-14,non-merge,定案 A＋C 回溯動畫，讓殘影收回並將粒子匯入手腕
+bb38d86,P1,2026-12-14,non-merge,定案 Echo 停留倒數光環及最後一秒的輕微閃爍
+a399f49,P1,2026-12-14,non-merge,確認 Echo 生成與消散動畫，記錄四關場景及光影提案
+bac73ab,P1,2026-12-14,non-merge,定案四關美術、時間核心伏筆與第四關 B 版光影
+99b8b32,P1,2026-12-14,non-merge,定案首次啟動開場、告別結局與製作名單流程
+50c96b7,P1,2026-12-14,non-merge,確認通關後解鎖結尾重播，補上開場與告別分鏡
+7f5404f,P1,2026-12-14,non-merge,補上選單、遊戲介面與背景故事揭露時機的提案
+45881eb,P1,2026-12-14,non-merge,確認通關後主選單美術，新增〈最後一個人〉故事提案
+2b9d9a8,P1,2026-12-14,non-merge,定案救援員身世、核心復原循環與兩聲敲擊的意義
+2f294ff,P1,2026-12-14,non-merge,彙整 12/22 英文 Demo 製作計畫，定案救援回憶與無線電對白
+37d36fb,P1,2026-12-14,merge,Merge pull request #39 from issue-18
+1ce314e,P1,2026-12-14,non-merge,讓四關預設以英文啟動並支援繁體中文切換
+72c5003,P1,2026-12-14,non-merge,讓四關本體與雙 Echo 共用白盔救援員動畫（#41）
+473e65b,P1,2026-12-14,non-merge,修正反向接力跳的承重方向，保留同時按 E 的動作（#41）
+7810c8a,P1,2026-12-14,non-merge,記錄 #41 四關實錄與 Windows 驗收結果
+aa13141,P1,2026-12-14,merge,Merge pull request #51 from issue-41
+794a3a5,P1,2026-12-15,non-merge,為四關加入錄製回溯與雙 Echo 生命週期特效（#42）
+be325b6,P1,2026-12-15,non-merge,修正原地推箱誤判回溯路徑並補上回歸測試（#42）
+49d680a,P1,2026-12-15,non-merge,記錄 #42 四關實錄、逐幀比對與 Windows 驗收結果
+dca8a66,P1,2026-12-15,merge,合併 PR #52｜錄製回溯與雙 Echo 生命週期（#42）
+a5794e9,P1,2026-12-15,non-merge,改善四關角色清晰度，加入近景跟隨、全景切換與遠端分身小窗
+cbb65de,P1,2026-12-15,non-merge,修正 Echo 停留倒數，依序顯示 3、2、1 並保留槽位編號
+10a4fe6,P1,2026-12-15,non-merge,完成 #43 四關雙槽時間軸、暫停操作明細與 Echo 三段停留光條
+91bc65c,P1,2026-12-16,non-merge,完成 #44 四關機關連線與獨立倒數警告，移除地面標記和擋箱器
+c856afc,P1,2026-12-16,non-merge,完成 #45 第一關觀察室、時間核心缺口與光束浮塵，供製作者試玩
+1c64c08,P1,2026-12-16,non-merge,完成 #45 測試井、工業機房與時間核心，讓末秒警告只壓暗遠景
+e34ab46,P1,2026-12-16,non-merge,依驗收意見移除 #45 第三關跳躍提示及第四關天窗、控制室標籤
+5d7fcf4,P1,2026-12-16,non-merge,移除第三、四關 T1 與第四關 T2 的額外按鈕名稱
+e6e01f6,P1,2026-12-17,non-merge,接入 #46 機關音效、Afterimage 循環與第四關同步分軌
+15881da,P1,2026-12-17,non-merge,修正 #46 夾死卡箱、重試殘音與雙門各自重置的聲音
+7534c87,P1,2026-12-17,non-merge,平衡 #46 同步紅閃的雙門警告音量
+d58f1af,P1,2026-12-17,non-merge,依製作者選用的 B 版提高 #46 兩關 T2 警告音五個半音
+3092849,P1,2026-12-17,non-merge,記錄 #46 聲音定案、實機混音與待驗項目
+87994d9,P1,2026-12-17,non-merge,整合 #47 主選單、四關直選、設定、暫停及結果畫面
+000c464,P1,2026-12-17,non-merge,記錄 #47 選單、設定與四關實機驗收結果
+9698030,P1,2026-12-17,non-merge,套用 #47 定案的 A++ 全像素字體
+73e747c,P1,2026-12-17,non-merge,讓 #47 音量保存後的警告測試沿用既有音效設定
+44f5e2d,P1,2026-12-18,non-merge,加入可跳過的校準實驗、第二槽解鎖與四關 H 分層提示
+266859a,P1,2026-12-18,non-merge,重做第二槽解鎖與校準事故演出，統一關卡標題並調整四關提示
+7ff8b75,P1,2026-12-18,non-merge,讓主角走出校準室，正式關卡進門後自動轉場
+c3c910b,P1,2026-12-18,non-merge,準備 #49 救援無線電、實驗廣播和觀察窗與晨光的分層素材
+a8d1d18,P1,2026-12-19,non-merge,串接 #49 救援演練、實驗廣播與第四關告別
+6e8908d,P1,2026-12-19,non-merge,補上 #49 救援員自願參加實驗與腕帶撐門模擬
+14139d4,P1,2026-12-20,non-merge,放緩 #49 救援演練與告別節奏，精簡核心警告
+d86cd16,P1,2026-12-21,non-merge,將四關 H 提示改為每關三層，聚焦關鍵解法
+85c1f40,P1,2026-12-21,non-merge,完成《Time Echo》雙主題配樂、過關轉場與結局銜接
+c192fc0,P1,2026-12-21,merge,合併 #56：完成《Time Echo》配樂與過場銜接
+ad98ed8,P1,2026-12-21,non-merge,記錄 #50 Windows 正式包驗收與 12/22 純簡報英文展示交接
+c52e591,P1,2026-12-21,merge,合併 #57：交付 Windows 打包驗收紀錄與英文簡報素材交接
